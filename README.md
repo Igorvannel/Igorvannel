@@ -41,7 +41,7 @@ Fondateur d'**[IGOR TEK](https://www.igortek.com)**, je travaille principalement
 | **[SocialBoost](https://socialboost.igortek.com)** | Plateforme de croissance sociale (followers, likes, vues, commentaires) sur 6 réseaux, prix en FCFA. En service. |
 | **Gestion intégrée** | Logiciel de gestion multi-entreprises avec modules Commerce et BTP : ventes, stocks, devis, factures. En production chez un client. |
 | **IGOR ID** | Fournisseur d'identité OpenID Connect : SSO, 2FA et portail développeurs pour les services IGOR TEK. En préparation. |
-| **NexCoin** | Plateforme d'échange crypto en FCFA (XAF ⇄ USDT/BTC/TRX), web et mobile. En préparation. |
+| **[NexCoin](https://nexcoin.igortek.com)** | Plateforme d'échange crypto en FCFA (XAF ⇄ USDT/BTC/TRX), web et mobile. En service. |
 
 ## 🧩 Projets publics
 
