@@ -43,13 +43,6 @@ Fondateur d'**[IGOR TEK](https://www.igortek.com)**, je travaille principalement
 | **IGOR ID** | Fournisseur d'identité OpenID Connect : SSO, 2FA et portail développeurs pour les services IGOR TEK. En préparation. |
 | **[NexCoin](https://nexcoin.igortek.com)** | Plateforme d'échange crypto en FCFA (XAF ⇄ USDT/BTC/TRX), web et mobile. En service. |
 
-## 🧩 Projets publics
-
-- **[afric-bancking-platform](https://github.com/Igorvannel/afric-bancking-platform)** — Plateforme bancaire microservices en Java 21 et Spring Cloud.
-- **[socialboost-front](https://github.com/Igorvannel/socialboost-front)** — Frontend Next.js de SocialBoost.
-- **[spring-boot-otp-login](https://github.com/Igorvannel/spring-boot-otp-login)** — Authentification par code OTP avec Spring Boot.
-- **[kubernetes-learn](https://github.com/Igorvannel/kubernetes-learn)** — Laboratoire Kubernetes et déploiement.
-
 ## 🌱 En ce moment
 
 - Approfondissement de **Kubernetes**, de l'**Infrastructure as Code** et des déploiements cloud
